@@ -6,7 +6,7 @@
 
 ### Java Full Stack Developer | Spring Boot | React.js
 
-I'm a final-year Computer Science and Engineering student (2027 batch), passionate about building scalable backend applications and full-stack web solutions.
+I'm a final-year Computer Science and Engineering student (2027 batch), focused on building scalable backend applications and modern full-stack web solutions using Java and Spring Boot.
 
 - 🔭 Working on Java and Spring Boot projects.
 - 🌱 Learning advanced Spring Boot, REST APIs and System Design.
@@ -32,11 +32,11 @@ I'm a final-year Computer Science and Engineering student (2027 batch), passiona
 
 ### 🚀 Featured Projects
 
-- [**ResumeForge AI**](https://github.com/v-sabari/resumeforge-frontend) – AI-powered resume builder.
-- [**ResumeForge Backend**](https://github.com/v-sabari/resumeforge-backend) – Spring Boot backend for resume generation and ATS scoring.
-- [**Campus Connect**](https://github.com/v-sabari/Campus-Connect-frontend) – Campus event management application.
-- [**Security Monitoring Platform**](https://github.com/v-sabari/Security-Monitoring-and-Authentication-Platform) – Security monitoring and authentication project.
-- [**Halleyx Workflow Engine**](https://github.com/v-sabari/halleyx-workflow-engine) – Rule-based workflow engine with asynchronous execution.
+- [**ResumeForge AI**](https://github.com/v-sabari/resumeforge-frontend) – AI-powered resume builder that helps job seekers create ATS-friendly resumes with AI-assisted suggestions.
+- [**ResumeForge Backend**](https://github.com/v-sabari/resumeforge-backend) – RESTful backend built with Java and Spring Boot, featuring authentication, resume management and AI-powered resume suggestions.
+- [**Campus Connect**](https://github.com/v-sabari/Campus-Connect-frontend) – Full-stack campus management platform designed to connect students and simplify campus event management.
+- [**Security Monitoring Platform**](https://github.com/v-sabari/Security-Monitoring-and-Authentication-Platform) – Backend-focused security platform featuring JWT authentication, role-based access control and application monitoring.
+- [**Halleyx Workflow Engine**](https://github.com/v-sabari/halleyx-workflow-engine) – Backend workflow engine that processes rule-based tasks with asynchronous execution and configurable workflow logic.
 
 ---
 
