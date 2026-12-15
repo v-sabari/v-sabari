@@ -39,22 +39,25 @@ I'm a final-year Computer Science and Engineering student (2027 batch), passiona
 
 ---
 
-## 📈 GitHub Contributions
+
+<h2 align="center">🐍 GitHub Contribution Snake</h2>
 
 <p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=v-sabari&theme=transparent&hide_border=true"
-    alt="GitHub Contribution Streak"
-    width="70%"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=v-sabari&theme=github-compact&hide_border=true"
-    alt="GitHub Contribution Activity Graph"
-    width="100%"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/v-sabari/v-sabari/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/v-sabari/v-sabari/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake Animation"
+      src="https://raw.githubusercontent.com/v-sabari/v-sabari/output/github-contribution-grid-snake.svg"
+      width="100%"
+    />
+  </picture>
 </p>
 
 ### 🔗 Connect With Me
