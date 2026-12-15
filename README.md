@@ -1,98 +1,146 @@
-\<!-- PROFILE BANNER -->
+<div align="center">
+<img src="./github-banner.png" width="100%">
+</div>
 
-\<p align="center">
-&#x20; \<img src="./github-banner.png" width="100%" alt="Sabari V - Java Full Stack Developer"/>
-\</p>
+<div align="center">
+<h1>Hi, I'm Sabari V 👋</h1>
+<h3>Java Full Stack Developer | Spring Boot | React.js</h3>
+<p><em>Building scalable backend applications and modern full-stack solutions.</em></p>
+</div>
 
-\<h1 align="center">Hi, I'm Sabari V 👋\</h1>
+<div align="center">
+<a href="https://github.com/v-sabari">
+<img src="https://img.shields.io/badge/GitHub-v--sabari-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/v-sabari">
+<img src="https://img.shields.io/badge/LinkedIn-v--sabari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+&nbsp;
+<a href="https://sabari-v-cse.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-sabari--v--cse-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+</a>
+</div>
 
-\<h3 align="center">Java Full Stack Developer | Spring Boot | React.js\</h3>
+🧑‍💻 About Me
+🎓 Final-year B.E. Computer Science and Engineering student (2027 batch).
+💻 Interested in Java Backend and Full Stack Development.
+🔭 Building applications using Java and Spring Boot.
+🌱 Currently learning advanced Spring Boot, REST APIs and System Design.
+🧩 Solved 250+ LeetCode problems using Java.
+🚀 Interested in developing scalable and real-world software applications.
+🌐 Portfolio: sabari-v-cse.vercel.app
+🛠️ Technical Skills
+Programming Languages
+<div align="center">
+<img src="https://skillicons.dev/icons?i=java,js">
+</div>
 
-\<p align="center">   Building scalable backend applications and modern full-stack solutions. \</p>
+Backend Development
+<div align="center">
+<img src="https://skillicons.dev/icons?i=spring,hibernate">
+</div>
 
----
+Frontend Development
+<div align="center">
+<img src="https://skillicons.dev/icons?i=react,html,css">
+</div>
 
-## 👨‍💻 About Me
+Databases
+<div align="center">
+<img src="https://skillicons.dev/icons?i=mysql,postgres">
+</div>
 
-- 🎓 Final-year B.E. Computer Science and Engineering student (2027 batch).
-- 💻 Passionate about Java Backend and Full Stack Development.
-- 🔭 Building applications using Java and Spring Boot.
-- 🌱 Currently improving my knowledge of Spring Boot, REST APIs and System Design.
-- 🧩 Solved 250+ LeetCode problems using Java.
-- 🌐 Portfolio: [sabari-v-cse.vercel.app](https://sabari-v-cse.vercel.app)
+Developer Tools
+<div align="center">
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode">
+</div>
 
----
+🚀 Featured Projects
+1. ResumeForge AI
+AI-powered resume builder for creating professional resumes with intelligent content suggestions.
 
-## 🛠️ Technical Skills
+Key Tech: React.js, Java, Spring Boot, OpenRouter API
 
-### Programming Languages
+Features:
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,js](https://skillicons.dev/icons?i=java,js)" alt="Java and JavaScript"/>
-\</p>
+Resume creation and customization
+AI-powered content suggestions
+Resume generation and management
+Repositories:
 
-### Backend Development
+Frontend: resumeforge-frontend
+Backend: resumeforge-backend
+2. Campus Connect
+Campus-focused application connecting students with campus activities and services.
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=spring,hibernate](https://skillicons.dev/icons?i=spring,hibernate)" alt="Spring Boot and Hibernate"/> \</p>
+Repositories:
 
-### Frontend Development
+Frontend: Campus-Connect-frontend
+Backend: Campus-Connect-backend
+3. Security Monitoring and Authentication Platform
+Application authentication and security monitoring project.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,html,css](https://skillicons.dev/icons?i=react,html,css)" alt="React, HTML and CSS"/>
-\</p>
+Repository: Security-Monitoring-and-Authentication-Platform
 
-### Databases
+4. Halleyx Workflow Engine
+Rule-based workflow engine processing workflow conditions with asynchronous execution.
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,postgres](https://skillicons.dev/icons?i=mysql,postgres)" alt="MySQL and PostgreSQL"/> \</p>
+Repository: halleyx-workflow-engine
 
-### Developer Tools
+📊 GitHub Statistics
+<div align="center">
+<a href="https://github.com/v-sabari">
+<img src="https://github-readme-stats.vercel.app/api?username=v-sabari&theme=transparent&hide_border=true&rank_icon=github" height="165" alt="GitHub Stats">
+</a>
+&nbsp;
+<a href="https://github.com/v-sabari">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=v-sabari&theme=transparent&hide_border=true&layout=compact" height="165" alt="Top Languages">
+</a>
+</div>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode](https://skillicons.dev/icons?i=git,github,postman,vscode)" alt="Git, GitHub, Postman and VS Code"/> \</p>
+🔥 Contribution Streak
+<div align="center">
+<a href="https://github.com/v-sabari">
+<img src="https://streak-stats.demolab.com/?user=v-sabari&theme=transparent&hide_border=true" width="70%" alt="GitHub Streak">
+</a>
+</div>
 
----
+📈 Contribution Activity
+<div align="center">
+<a href="https://github.com/v-sabari">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=v-sabari&theme=github-compact&hide_border=true" width="100%" alt="Contribution Graph">
+</a>
+</div>
 
-## 🚀 Featured Projects
+🏆 Coding Profiles
+<div align="center">
+<a href="https://leetcode.com/u/v-sabari/">
+<img src="https://img.shields.io/badge/LeetCode-v--sabari-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
+</a>
+&nbsp;
+<a href="https://github.com/v-sabari">
+<img src="https://img.shields.io/badge/GitHub-v--sabari-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+</div>
 
-### 1. ResumeForge AI
+🤝 Connect With Me
+<div align="center">
+<a href="https://www.linkedin.com/in/v-sabari">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+&nbsp;
+<a href="https://sabari-v-cse.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+</a>
+&nbsp;
+<a href="https://github.com/v-sabari">
+<img src="https://img.shields.io/github/followers/v-sabari?label=Follow&style=for-the-badge&logo=github&color=181717" alt="GitHub Follow">
+</a>
+</div>
 
-AI-powered resume builder designed to help job seekers create professional resumes.
-
-- Frontend: React.js
-- Backend: Java and Spring Boot
-
-[View Frontend](https://github.com/v-sabari/resumeforge-frontend) | [View Backend](https://github.com/v-sabari/resumeforge-backend)
-
-### 2. Campus Connect
-
-A campus-focused application for connecting students and managing campus activities.
-
-[View Frontend](https://github.com/v-sabari/Campus-Connect-frontend) | [View Backend](https://github.com/v-sabari/Campus-Connect-backend)
-
-### 3. Security Monitoring and Authentication Platform
-
-A project focused on authentication and security monitoring.
-
-[View Repository](https://github.com/v-sabari/Security-Monitoring-and-Authentication-Platform)
-
-### 4. Halleyx Workflow Engine
-
-A rule-based workflow engine with asynchronous execution.
-
-[View Repository](https://github.com/v-sabari/halleyx-workflow-engine)
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=v-sabari&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=v-sabari\&show_icons=true\&theme=transparent\&hide_border=true)" alt="GitHub Statistics"/>
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=v-sabari&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=v-sabari\&layout=compact\&theme=transparent\&hide_border=true)" alt="Most Used Languages"/>
-\</p>
-
----
-
-## 🔗 Connect With Me
-
-\<p align="center">   \<a href="[https://www.linkedin.com/in/v-sabari](https://www.linkedin.com/in/v-sabari)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>   \</a>   \<a href="[https://sabari-v-cse.vercel.app](https://sabari-v-cse.vercel.app)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge\&logo=vercel)" alt="Portfolio"/>   \</a>   \<a href="[https://leetcode.com/u/v-sabari/](https://leetcode.com/u/v-sabari/)">     \<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode)" alt="LeetCode"/>   \</a> \</p>
-
-\<p align="center">   \<i>Thanks for visiting my GitHub profile! ⭐\</i> \</p>
+<div align="center">
+<b>💡 Always learning. Always building. Always improving.</b>
+<br><br>
+<b>⭐ Thanks for visiting my GitHub profile! ⭐</b>
+</div>
