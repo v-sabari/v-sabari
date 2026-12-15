@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./github-banner.png" width="100%" alt="Sabari V - Java Full Stack Developer"/>
+</p>
+
 # Hi, I'm Sabari V 👋
 
 ### Java Full Stack Developer | Spring Boot | React.js
@@ -38,21 +42,47 @@ I'm a final-year Computer Science and Engineering student (2027 batch), passiona
 
 ### 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=v-sabari&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=v-sabari\&show_icons=true\&theme=transparent\&hide_border=true)" height="165" alt="GitHub Stats"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=v-sabari&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=v-sabari\&layout=compact\&theme=transparent\&hide_border=true)" height="165" alt="Top Languages"/>
-\</p>
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=v-sabari&show_icons=true&theme=transparent&hide_border=true"
+    height="165"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=v-sabari&layout=compact&theme=transparent&hide_border=true"
+    height="165"
+    alt="Top Languages"
+  />
+</p>
 
 ---
 
 ### 🐍 GitHub Contribution Snake
 
-\<p align="center">   \<picture>     \<source       media="(prefers-color-scheme: dark)"       srcset="[https://raw.githubusercontent.com/v-sabari/v-sabari/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/v-sabari/v-sabari/output/github-contribution-grid-snake-dark.svg)"     />     \<source       media="(prefers-color-scheme: light)"       srcset="[https://raw.githubusercontent.com/v-sabari/v-sabari/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/v-sabari/v-sabari/output/github-contribution-grid-snake.svg)"     />     \<img       src="[https://raw.githubusercontent.com/v-sabari/v-sabari/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/v-sabari/v-sabari/output/github-contribution-grid-snake.svg)"       alt="GitHub Contribution Snake Animation"       width="100%"     />   \</picture> \</p>
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/v-sabari/v-sabari/output/github-contribution-grid-snake.svg"
+    alt="GitHub Contribution Snake Animation"
+    width="100%"
+  />
+</p>
 
 ---
 
 ### 🔗 Connect With Me
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/v-sabari](https://www.linkedin.com/in/v-sabari)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>   \</a>   \<a href="[https://sabari-v-cse.vercel.app](https://sabari-v-cse.vercel.app)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=for-the-badge\&logo=vercel)" alt="Portfolio"/>   \</a>   \<a href="[https://leetcode.com/u/v-sabari/](https://leetcode.com/u/v-sabari/)">     \<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode)" alt="LeetCode"/>   \</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/v-sabari">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://sabari-v-cse.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=for-the-badge&logo=vercel" alt="Portfolio"/>
+  </a>
+  <a href="https://leetcode.com/u/v-sabari/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" alt="LeetCode"/>
+  </a>
+</p>
 
-\<p align="center">   ⭐ Thanks for visiting my profile! \</p>
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
